@@ -91,10 +91,8 @@ dart analyze
 9. Demonstrar uma entrada inválida (por exemplo, valor zero ou opção inexistente) e mostrar que o programa continua funcionando.
 10. Encerrar escolhendo a opção 0.
 
-## Uso de inteligência artificial
 
-A inteligência artificial foi utilizada como apoio para estruturar o projeto, elaborar uma primeira versão do código, organizar a documentação e sugerir testes. O código deve ser revisado e executado pelos integrantes. As funcionalidades foram organizadas em classes e métodos para facilitar a compreensão, e os testes automatizados ajudam a verificar os cálculos, filtros, remoção e validações.
 
 ## Observação
 
-As movimentações são mantidas apenas em memória durante a execução. Não há banco de dados, Flutter ou API externa, conforme as orientações do desafio.
+As movimentações são mantidas apenas em memória durante a execução. Não há banco de dados, Flutter ou API externa
